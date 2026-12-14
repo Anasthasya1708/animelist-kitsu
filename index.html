@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnimeList — Katalog Anime</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="/" class="logo">Anime<span>List</span></a>
+    <form id="search-form" class="search" role="search">
+      <input id="search-input" type="search" placeholder="Cari anime… (mis. Naruto)" autocomplete="off" />
+      <button type="submit">Cari</button>
+    </form>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <h1 id="page-title">Anime Terpopuler</h1>
+      <a id="reset-link" href="/" class="reset hidden">✕ Hapus pencarian</a>
+    </div>
+
+    <section id="anime-list" class="grid" aria-live="polite"></section>
+
+    <nav id="pagination" class="pagination hidden">
+      <button id="prev-btn" type="button">← Sebelumnya</button>
+      <span id="page-info"></span>
+      <button id="next-btn" type="button">Berikutnya →</button>
+    </nav>
+  </main>
+
+  <footer class="footer">Data dari <a href="https://kitsu.app" target="_blank" rel="noopener">Kitsu API</a></footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
